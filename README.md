@@ -4,4 +4,4 @@
 * Create a PDF for each Excel file
 * Add table from Excel to PDF 
 * Add total price
-* Multicells
+* Add company name and logo
