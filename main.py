@@ -49,6 +49,12 @@ for path in filepaths:
     pdf.set_font(family="Times", size=16, style="B")
     pdf.cell(w=50, h=15, txt=f"The total price is {total}.")
 
+    # Add company name and logo
+    pdf.ln()
+    pdf.set_font(family="Times", size=16, style="B")
+    pdf.cell(w=40, h=15, txt="Python Project")
+    pdf.image("python.png", h=12)
+
     # Make a directory for PDF invoices if it doesn't exist
     PDFs_dir = Path("PDFs")
     PDFs_dir.mkdir(parents=True, exist_ok=True)
